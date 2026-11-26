@@ -1,0 +1,6 @@
+{
+  "name": "AadhaarMed ABHA - Emergency Health Record Exchange",
+  "description": "Federated emergency health record exchange linking Aadhaar/ABHA cards with ABDM and FHIR interoperability for instant hospital triage.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
